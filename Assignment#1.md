@@ -17,7 +17,7 @@ The methodology used for the program is a combination of two "while" and a serie
 the results are very satisfactory; the program works without any errors or bugs, and it displays us the result requested
 
 - Conclusion: 
-In conclusion, the program required just 2KB of storage and all the code is written in 67 lines totally. 
+In conclusion, the program required just 2KB of storage and all the code is written in 67 lines totally. (it is possible to see all the code in the "code" section in Lorenzo-Cel/Introduction-to-CIS)
 
 - Future work: 
 I plan to write a program using functions in Python and I will explain how I do this
