@@ -18,7 +18,7 @@ Now, into the attached file, it is possible to see that a table for MVS Students
 the results are very satisfactory; the database is created correctly and all the written codes work.
 
 - Conclusion: 
-In conclusion, the program required just 2KB of storage and all the code is written in 67 lines totally. (it is possible to see all the code in the "code" section in Lorenzo-Cel/Introduction-to-CIS)
+In conclusion, databases are really important, and they are the base for storing data and showing information. SQL is the main language to create one, even though it is possible to use some programs which simplify creating a database, like access, which is a program created by microsoft and contained in the "office".
 
 - Future work: 
-I plan to write a program using functions in Python and I will explain how I do this
+A good implementation as a future work can be the creation of different tables based on some different conditions. 
