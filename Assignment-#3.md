@@ -12,6 +12,9 @@ SQL is a language used to create and manage databases. In this case, it has been
 
 - Methodology: 
 Before explaining deeply all the codes, it is important to know all the bases to create a database. First of all, a database is a method to store all the information of a particular company, school, etc. it is possible to represent a database like a table, where all the columns are named "fields" where they contain all students, products or employee information, and all the rows named "Record" where contain the actual products, students, etc. All the records are uniquely identified field called "primary key". It is used to identify a specific item in the database, and to make all the record different from each others.
+
+[SQL Script](https://github.com/Lorenzo-Cel/Introduciton-to-CIS/blob/master/SQL.txt)
+
 Now, into the attached file, it is possible to see that a table for MVS Students has been created on top. it contains all the necessary information to identify a student. The primary key, in this case, is the Student ID which is uniquely associated with each student. Under the table, there are a few codes used to manage the entire database. the first one is "SELECT": it is used to select all the record which respect a certain condition; in this case, all the students who are male have to be printed. The code "INSERT" is used to append a new record into the database; in this case it will be appended "123456789" in the ID field and "Lorenzo" in the StuName field. Next, there is "UPDATE" which are able to modify a field based on a condition. in this case, for each student who comes from chicago is going to be named as "new name". the last code is "DELETE" which, as its name, is able to delete an entire record based on a condition, so all the students who come from chicago will be deleted.
 
 - Results: 
